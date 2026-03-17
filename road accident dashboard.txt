@@ -1,0 +1,37 @@
+road accient dashboard
+
+1.data cleaning
+2.data processing
+3.data analysis
+4.data visualization
+5.report/dashboard
+
+requirement
+clients wants to create a road accident dashboard for year 2021 and 2022 so that they can  have insight on the below requirements.
+
+1.primary kpi--total casualities taken place after the accident
+2.primary kpi's--total casualties & percentange of total with respect to accident severity and maximum casualites by type of vehicle.
+3.secondary kpi's--total casualties with respect to vehicle type
+4.monthly trend showing comparsion of casualities for curreent year and previous year
+5.maximum casualties by road type.
+6.distribution of total casualties by road surface
+7.relation between casualties by area/location & by day/night
+
+
+
+stakeholders
+1.ministry of transport
+2.road transport department
+3.police force
+4.emergeny services department
+5.road safety corps
+6.transport operator
+7.traffic management agencies
+8.public
+9.media
+
+
+metadata
+1.file extension--.xlsx
+2.no of rows--3.07 million
+3. no of fields--21
